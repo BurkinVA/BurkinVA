@@ -1,16 +1,31 @@
-## Hi there 👋
 
-<!--
-**BurkinVA/BurkinVA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Burkin
 
-Here are some ideas to get you started:
+Full-stack developer working on DonutSMP across Minecraft and Roblox.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently working on
+
+- **DonutSMP** — Minecraft & Roblox development.
+- **Goliath** — Distributed, cross-server multiplayer infrastructure.
+
+### Languages
+
+![Languages](https://skillicons.dev/icons?i=rust,cpp,cs,py,js,ts,lua,php,haskell,html,css&theme=dark)
+
+Also familiar with Luau, HolyC, and the .NET ecosystem.
+
+### Technologies
+
+![Technologies](https://skillicons.dev/icons?i=robloxstudio,unity,react,tailwind,dotnet,git,linux,blender&theme=dark)
+
+### Interests
+
+- Minecraft & Roblox development
+- Distributed systems & infrastructure
+- Reverse engineering
+- Low-level programming
+- Performance optimization
+
+---
+
+[Twitter / X](https://x.com/0xburkin)
