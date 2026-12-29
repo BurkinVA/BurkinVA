@@ -6,7 +6,7 @@ Full-stack developer working on DonutSMP across Minecraft and Roblox.
 ### Currently working on
 
 - **DonutSMP** — Minecraft & Roblox development.
-- **Goliath** — Distributed, cross-server multiplayer infrastructure.
+- **[Goliath](https://github.com/BurkinVA/Goliath)** — Distributed, cross-server multiplayer infrastructure.
 
 ### Languages
 
